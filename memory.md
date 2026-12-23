@@ -88,7 +88,7 @@ Functions:
 - `mode_entitlements`: user can SELECT own. INSERT/UPDATE/DELETE go through service role only.
 - `user_roles`: user can SELECT own roles. ALL ops gated to admin via `has_role()`. **Explicit deny for non-admin INSERT/UPDATE/DELETE** added to close the privilege-escalation gap flagged by the security scanner.
 
-**Test account** (seeded): `xyz@gmail.com` / `Password@123` — verified, all 3 modes active for 1 year. Used for QA only; do NOT ship to production.
+**Test account** (seeded): credentials kept outside the repo (ask the maintainer) — verified, all 3 modes active for 1 year. Used for QA only; do NOT ship to production.
 
 ---
 
